@@ -104,7 +104,7 @@ const projects = [
 
 const stats = [
   { label: 'Onboarding Speed', value: '50%', suffix: '+' },
-  { label: 'Response Time', value: '200', suffix: 'ms' },
+  { label: 'Response Tim', value: '200', suffix: 'ms' },
   { label: 'Accuracy', value: '45%', suffix: '+' },
 ];
 
